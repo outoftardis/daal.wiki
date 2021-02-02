@@ -1,5 +1,8 @@
 Welcome to the oneDAL wiki!
 
+table {
+    width:100%;
+}
 
 |Document|<div style="width:50%;">Description</div>|
 |:---|:------------|
