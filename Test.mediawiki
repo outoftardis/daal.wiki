@@ -1,4 +1,7 @@
 {| class="wikitable" style="width: 100%;"
-| style="width: 30%"| '''This column is 30% counted from 85% of the screen width'''
-| style="width: 70%"| '''This column is 70% counted from 85% of the screen width'''
+| style="width: 30%"| Document
+| style="width: 70%"| Description
+|-
+| style="width: 30%"| '''Release Notes'''
+| style="width: 70%"| '''Check out our release notes'''
 |}
