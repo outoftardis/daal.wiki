@@ -1,6 +1,6 @@
 Welcome to the oneDAL wiki!
 
 
-|Document|Description|
+|Document|<div style="width:700px">Description</div>|
 |:---|:------------|
-|Release notes|Check release notes.<img width=500/>|
+|Release notes|Check release notes.|
